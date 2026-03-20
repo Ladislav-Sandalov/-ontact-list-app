@@ -1,0 +1,20 @@
+.contact-list {
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.contact-list h3 {
+  padding: 15px;
+  margin: 0;
+  background-color: #f8f9fa;
+  border-bottom: 2px solid #007bff;
+  color: #333;
+}
+
+.contact-list-empty {
+  text-align: center;
+  padding: 40px;
+  color: #666;
+  font-style: italic;
+}

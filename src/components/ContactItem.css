@@ -1,0 +1,53 @@
+.contact-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+  transition: background-color 0.3s;
+}
+
+.contact-item:hover {
+  background-color: #f8f9fa;
+}
+
+.contact-info {
+  flex: 1;
+}
+
+.contact-name {
+  margin-bottom: 5px;
+  color: #333;
+  font-size: 16px;
+}
+
+.contact-detail {
+  color: #666;
+  font-size: 14px;
+  margin: 3px 0;
+}
+
+.contact-label {
+  font-weight: 600;
+  color: #555;
+  margin-right: 5px;
+}
+
+.delete-btn {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  font-size: 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s;
+}
+
+.delete-btn:hover {
+  background-color: #c82333;
+}
